@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U-nicell - Celulares y Accesorios en Panamá</title>
+    <link rel="icon" type="image/png" href="imagenes/logo.png">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="inicio">
+<div class="barra-info">
+    <div class="barra-izq">
+        Bienvenido a <strong>U-nicell</strong> • <em>Tecnología con identidad universitaria</em>
+    </div>
+    <div class="barra-der">
+        <span id="textoSucursalTop">Panamá Oeste</span>
+        <a href="tel:+50762839352">+507 6283-9352</a>
+        <span class="moneda-tag">PA B/.</span>
+        <button type="button" id="btnTema" class="btn-tema" aria-label="Cambiar tema">Oscuro</button>
+    </div>
+</div>
+
+<header>
+    <div class="header-principal">
+        <a href="index.html" class="logo" aria-label="U-nicell Inicio">
+            <div class="logo-3d-escena" aria-hidden="true">
+                <div class="logo-3d-aro"></div>
+                <div class="logo-3d-medalla">
+                    <span class="logo-3d-capa logo-3d-fondo"></span>
+                    <span class="logo-3d-capa logo-3d-borde"></span>
+                    <span class="logo-3d-capa logo-3d-frente"></span>
+                    <svg class="logo-3d-svg" viewBox="0 0 64 64" fill="none">
+                        <path d="M18 14v21c0 8.8 6.2 15 14 15s14-6.2 14-15V14h-7.5v20.6c0 4.6-2.7 7.9-6.5 7.9s-6.5-3.3-6.5-7.9V14H18z" fill="#ffffff"/>
+                        <path class="logo-3d-rayo" d="M35.5 13L24 31.5h7.6L28.5 47 41 27.5h-7.8L35.5 13z" fill="#4ade80"/>
+                        <path class="logo-3d-rayo-brillo" d="M34.6 15.5L26.5 30.2h5.2L34.6 15.5z" fill="#f7d44a"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="logo-texto">
+                <strong>U-NI<span>CELL</span></strong>
+                <small>Celulares &amp; Accesorios</small>
+            </div>
+        </a>
+
+        <form class="buscador-header" id="buscadorGlobal">
+            <input type="search" id="textoGlobal" placeholder="Buscar celulares, cargadores, audífonos, covers, baterías..." aria-label="Buscar producto">
+            <button type="submit" aria-label="Buscar"><svg class="icono-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        </form>
+
+        <div class="acciones-header">
+            <div class="caja-sucursal">
+                <div>
+                    <small>Sucursal</small>
+                    <select id="selectorSucursal" aria-label="Seleccionar sucursal">
+                        <option value="Panamá Oeste">Panamá Oeste</option>
+                        <option value="Ciudad de Panamá">Ciudad de Panamá</option>
+                        <option value="David, Chiriquí">David, Chiriquí</option>
+                        <option value="Colón">Colón</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="button" class="widget-carrito" id="btnAbrirCajon" aria-label="Ver mi carrito">
+                <div class="icono-carrito-wrap">
+                    <svg class="icono-svg icono-carrito-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3.5h3l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h9.3a1.5 1.5 0 0 0 1.45-1.15L21.5 7.5H6.3"/></svg>
+                    <span id="contadorCarrito" class="contador">0</span>
+                </div>
+                <div class="texto-carrito">
+                    <small>MI CARRITO</small>
+                    <strong id="totalHeaderCarrito">B/. 0.00</strong>
+                </div>
+            </button>
+        </div>
+    </div>
+
+    <div class="barra-nav">
+        <div class="barra-nav-interior">
+            <nav>
+                <a href="index.html" class="activo">Inicio</a>
+                <a href="productos.html">Catálogo Completo</a>
+                <a href="productos.html?marca=Ofertas">Ofertas Flash</a>
+                <a href="carrito.html">Carrito</a>
+                <a href="contacto.html">Formulario de Compra</a>
+                <a href="quienes-somos.html">Quiénes somos</a>
+            </nav>
+            <div class="nav-contacto-rapido">
+                <a class="nav-wa-link" href="https://wa.me/50762839352?text=Hola%20U-nicell%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"><svg class="icono-wa-inline" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.85 3 3 8.81 3 15.96c0 2.29.6 4.53 1.74 6.5L3 29l6.73-1.76a13.06 13.06 0 0 0 6.31 1.61h.01c7.19 0 13.04-5.82 13.04-12.97C29.09 8.81 23.23 3 16.04 3zm7.58 18.37c-.32.9-1.87 1.72-2.59 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.27-.41-2.18-.8-3.83-1.65-6.33-5.51-6.52-5.76-.19-.26-1.56-2.06-1.56-3.94 0-1.87.98-2.8 1.33-3.18.35-.38.76-.48 1.01-.48.25 0 .51.01.73.02.24.01.55-.09.86.65.32.76 1.09 2.65 1.19 2.84.1.19.16.41.03.66-.13.26-.19.41-.38.64-.19.22-.4.5-.57.67-.19.19-.39.39-.17.77.22.38.99 1.63 2.13 2.64 1.47 1.3 2.7 1.7 3.09 1.89.38.19.6.16.82-.1.22-.25.95-1.1 1.21-1.48.25-.38.51-.32.86-.19.35.13 2.22 1.04 2.6 1.23.38.19.64.29.73.45.1.16.1.94-.22 1.84z"/></svg> Ventas y WhatsApp: <strong>+507 6283-9352</strong></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section class="contenedor inicio-hero-layout" aria-label="Categorías y destacados">
+    <aside class="panel-categorias" aria-label="Nuestras Categorías">
+        <div class="panel-categorias-titulo">
+            <svg class="panel-categorias-icono" viewBox="0 0 18 18" aria-hidden="true">
+                <rect x="1" y="1" width="4" height="4" rx="1"/>
+                <rect x="7" y="1" width="4" height="4" rx="1"/>
+                <rect x="13" y="1" width="4" height="4" rx="1"/>
+                <rect x="1" y="7" width="4" height="4" rx="1"/>
+                <rect x="7" y="7" width="4" height="4" rx="1"/>
+                <rect x="13" y="7" width="4" height="4" rx="1"/>
+                <rect x="1" y="13" width="4" height="4" rx="1"/>
+                <rect x="7" y="13" width="4" height="4" rx="1"/>
+                <rect x="13" y="13" width="4" height="4" rx="1"/>
+            </svg>
+            <span>Nuestras Categorías</span>
+        </div>
+        <nav class="menu-cat-lista" id="menuCategoriasInicio" aria-label="Lista vertical de categorías">
+            <a href="productos.html"><span>Todos los productos</span><span class="cat-flecha" aria-hidden="true">›</span></a>
+            <a href="productos.html?marca=Celulares"><span>Celulares</span><span class="cat-flecha" aria-hidden="true">›</span></a>
+            <a href="productos.html?marca=Cargadores"><span>Cargadores</span><span class="cat-flecha" aria-hidden="true">›</span></a>
+            <a href="productos.html?marca=Aud%C3%ADfonos"><span>Audífonos</span><span class="cat-flecha" aria-hidden="true">›</span></a>
+            <a href="productos.html?marca=Covers%20y%20Protecci%C3%B3n"><span>Covers y Protección</span><span class="cat-flecha" aria-hidden="true">›</span></a>
+            <a href="productos.html?marca=Accesorios"><span>Accesorios</span><span class="cat-flecha" aria-hidden="true">›</span></a>
+            <a href="productos.html?marca=Ofertas"><span>Ofertas Flash</span><span class="cat-flecha" aria-hidden="true">›</span></a>
+        </nav>
+    </aside>
+
+    <div class="hero-carrusel" id="heroCarrusel" aria-label="Destacados en movimiento">
+        <button type="button" class="carrusel-flecha izq" id="btnSlideAnt" aria-label="Anterior">‹</button>
+        <button type="button" class="carrusel-flecha der" id="btnSlideSig" aria-label="Siguiente">›</button>
+        <div class="slides-contenedor" id="slidesBanner"></div>
+        <div class="carrusel-puntos" id="carruselPuntos" aria-label="Indicadores del banner"></div>
+    </div>
+</section>
+
+<section class="franja-comercial" aria-label="Productos y accesorios U-nicell">
+    <div class="franja-etiqueta"><span class="punto-vivo"></span> EN MOVIMIENTO</div>
+    <div class="marquesina-productos" aria-label="Categorías U-nicell">
+        <div class="marquesina-pista">
+            <span>Celulares 5G</span><span>Cargadores rápidos</span><span>Audífonos</span><span>Covers y protección</span><span>Smartwatches</span><span>Power banks</span><span>Accesorios</span>
+            <span aria-hidden="true">Celulares 5G</span><span aria-hidden="true">Cargadores rápidos</span><span aria-hidden="true">Audífonos</span><span aria-hidden="true">Covers y protección</span><span aria-hidden="true">Smartwatches</span><span aria-hidden="true">Power banks</span><span aria-hidden="true">Accesorios</span>
+        </div>
+    </div>
+    <a class="franja-cta" href="productos.html">Ver catálogo →</a>
+</section>
+
+<section class="contenedor">
+    <div class="encabezado-seccion">
+        <h2>Ofertas de la semana</h2>
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+            <button type="button" class="boton btn-nuevo-prod solo-admin" onclick="abrirModalNuevoProducto()" hidden>+ Incluir producto</button>
+            <button type="button" class="boton btn-admin-toggle solo-admin" onclick="abrirModalAdmin()" hidden>Modificar catálogo (Admin)</button>
+            <a href="productos.html" id="enlaceTotalCatalogo">Ver los 50 productos →</a>
+            <a href="productos.html?marca=Ofertas">Ver todas las ofertas →</a>
+        </div>
+    </div>
+    <div class="grid" id="ofertas"></div>
+</section>
+
+<section class="contenedor">
+    <div class="encabezado-seccion">
+        <h2>Destacados por categoría</h2>
+        <a href="productos.html">Ver catálogo completo →</a>
+    </div>
+    <div class="grid" id="destacados"></div>
+</section>
+
+<footer>
+    <div class="contenedor pie">
+        <div>
+            <div class="pie-marca">U-NI<span>CELL</span></div>
+            <p><strong style="color:#fff;">Smartphones, Celulares 5G y Tecnología Móvil en Panamá</strong></p>
+            <p>Plataforma especializada en celulares desbloqueados de fábrica, equipos certificados y entrega garantizada en todo el país.</p>
+            <p class="pie-autor">Creado por Jonathan Marin y Larish Septimo</p>
+        </div>
+        <div>
+            <h4>Navegación</h4>
+            <ul class="pie-enlaces">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Catálogo Completo</a></li>
+                <li><a href="productos.html?marca=Ofertas">Ofertas Flash</a></li>
+                <li><a href="carrito.html">Carrito de Compras</a></li>
+                <li><a href="contacto.html">Formulario de Compra</a></li>
+                <li><a href="quienes-somos.html">Quiénes somos</a></li>
+            </ul>
+        </div>
+        <div>
+            <h4>Contacto y Atención</h4>
+            <p><strong style="color:#fff;">Unicel Panamá</strong></p>
+            <p>Sedes UP: Campus Central • CRU San Miguelito • CRU Panamá Oeste • CRU Colón • CRU Coclé • CRU Veraguas • <a href="quienes-somos.html#sucursales" style="color:#f7d44a;font-weight:700;">Ver direcciones</a></p>
+            <p>Tel / WhatsApp: <a href="tel:+50762839352" style="color:#f7d44a;font-weight:700;">+507 6283-9352</a> <a class="pie-wa-link" href="https://wa.me/50762839352?text=Hola%20U-nicell%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"><svg class="icono-wa-inline" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.85 3 3 8.81 3 15.96c0 2.29.6 4.53 1.74 6.5L3 29l6.73-1.76a13.06 13.06 0 0 0 6.31 1.61h.01c7.19 0 13.04-5.82 13.04-12.97C29.09 8.81 23.23 3 16.04 3zm7.58 18.37c-.32.9-1.87 1.72-2.59 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.27-.41-2.18-.8-3.83-1.65-6.33-5.51-6.52-5.76-.19-.26-1.56-2.06-1.56-3.94 0-1.87.98-2.8 1.33-3.18.35-.38.76-.48 1.01-.48.25 0 .51.01.73.02.24.01.55-.09.86.65.32.76 1.09 2.65 1.19 2.84.1.19.16.41.03.66-.13.26-.19.41-.38.64-.19.22-.4.5-.57.67-.19.19-.39.39-.17.77.22.38.99 1.63 2.13 2.64 1.47 1.3 2.7 1.7 3.09 1.89.38.19.6.16.82-.1.22-.25.95-1.1 1.21-1.48.25-.38.51-.32.86-.19.35.13 2.22 1.04 2.6 1.23.38.19.64.29.73.45.1.16.1.94-.22 1.84z"/></svg> Abrir WhatsApp</a></p>
+            <p>Correo: larish@unicel.com.pa</p>
+        </div>
+    </div>
+    <p class="copy">&copy; 2026 U-nicell • Creado por <strong>Jonathan Marin y Larish Septimo</strong>. Todos los derechos reservados.</p>
+</footer>
+<div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+<script src="js/funciones.js"></script>
+</body>
+</html>

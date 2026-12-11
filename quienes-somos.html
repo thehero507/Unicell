@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiénes somos | U-nicell</title>
+    <link rel="icon" type="image/png" href="imagenes/logo.png">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="nosotros">
+<div class="barra-info">
+    <div class="barra-izq">Bienvenido a <strong>U-nicell</strong> • <em>Tecnología con identidad universitaria</em></div>
+    <div class="barra-der">
+        <span id="textoSucursalTop">Panamá Oeste</span>
+        <a href="tel:+50762839352">+507 6283-9352</a>
+        <span class="moneda-tag">PA B/.</span>
+        <button type="button" id="btnTema" class="btn-tema" aria-label="Cambiar tema">Oscuro</button>
+    </div>
+</div>
+
+<header>
+    <div class="header-principal">
+        <a href="index.html" class="logo" aria-label="U-nicell Inicio">
+            <div class="logo-3d-escena" aria-hidden="true">
+                <div class="logo-3d-aro"></div>
+                <div class="logo-3d-medalla">
+                    <span class="logo-3d-capa logo-3d-fondo"></span>
+                    <span class="logo-3d-capa logo-3d-borde"></span>
+                    <span class="logo-3d-capa logo-3d-frente"></span>
+                    <svg class="logo-3d-svg" viewBox="0 0 64 64" fill="none">
+                        <path d="M18 14v21c0 8.8 6.2 15 14 15s14-6.2 14-15V14h-7.5v20.6c0 4.6-2.7 7.9-6.5 7.9s-6.5-3.3-6.5-7.9V14H18z" fill="#ffffff"/>
+                        <path class="logo-3d-rayo" d="M35.5 13L24 31.5h7.6L28.5 47 41 27.5h-7.8L35.5 13z" fill="#4ade80"/>
+                        <path class="logo-3d-rayo-brillo" d="M34.6 15.5L26.5 30.2h5.2L34.6 15.5z" fill="#f7d44a"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="logo-texto"><strong>U-NI<span>CELL</span></strong><small>Celulares &amp; Accesorios</small></div>
+        </a>
+        <form class="buscador-header" id="buscadorGlobal">
+            <input type="search" id="textoGlobal" placeholder="Buscar celulares, cargadores, audífonos, covers, baterías..." aria-label="Buscar producto">
+            <button type="submit" aria-label="Buscar"><svg class="icono-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+        </form>
+        <div class="acciones-header">
+            <div class="caja-sucursal"><div><small>Sucursal</small><select id="selectorSucursal" aria-label="Seleccionar sucursal"><option value="Panamá Oeste">Panamá Oeste</option><option value="Ciudad de Panamá">Ciudad de Panamá</option><option value="David, Chiriquí">David, Chiriquí</option><option value="Colón">Colón</option></select></div></div>
+            <button type="button" class="widget-carrito" id="btnAbrirCajon" aria-label="Ver mi carrito"><div class="icono-carrito-wrap"><svg class="icono-svg icono-carrito-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2.5 3.5h3l2.2 11.2a1.5 1.5 0 0 0 1.5 1.2h9.3a1.5 1.5 0 0 0 1.45-1.15L21.5 7.5H6.3"/></svg><span id="contadorCarrito" class="contador">0</span></div><div class="texto-carrito"><small>MI CARRITO</small><strong id="totalHeaderCarrito">B/. 0.00</strong></div></button>
+        </div>
+    </div>
+    <div class="barra-nav"><div class="barra-nav-interior"><nav>
+        <a href="index.html">Inicio</a><a href="productos.html">Catálogo Completo</a><a href="productos.html?marca=Ofertas">Ofertas Flash</a><a href="carrito.html">Carrito</a><a href="contacto.html">Formulario de Compra</a><a href="quienes-somos.html" class="activo">Quiénes somos</a>
+    </nav><div class="nav-contacto-rapido"><a class="nav-wa-link" href="https://wa.me/50762839352?text=Hola%20U-nicell%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"><svg class="icono-wa-inline" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.85 3 3 8.81 3 15.96c0 2.29.6 4.53 1.74 6.5L3 29l6.73-1.76a13.06 13.06 0 0 0 6.31 1.61h.01c7.19 0 13.04-5.82 13.04-12.97C29.09 8.81 23.23 3 16.04 3zm7.58 18.37c-.32.9-1.87 1.72-2.59 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.27-.41-2.18-.8-3.83-1.65-6.33-5.51-6.52-5.76-.19-.26-1.56-2.06-1.56-3.94 0-1.87.98-2.8 1.33-3.18.35-.38.76-.48 1.01-.48.25 0 .51.01.73.02.24.01.55-.09.86.65.32.76 1.09 2.65 1.19 2.84.1.19.16.41.03.66-.13.26-.19.41-.38.64-.19.22-.4.5-.57.67-.19.19-.39.39-.17.77.22.38.99 1.63 2.13 2.64 1.47 1.3 2.7 1.7 3.09 1.89.38.19.6.16.82-.1.22-.25.95-1.1 1.21-1.48.25-.38.51-.32.86-.19.35.13 2.22 1.04 2.6 1.23.38.19.64.29.73.45.1.16.1.94-.22 1.84z"/></svg> Ventas y WhatsApp: <strong>+507 6283-9352</strong></a></div></div></div>
+</header>
+
+<main>
+    <section class="nosotros-hero">
+        <div class="contenedor nosotros-hero-contenido">
+            <div>
+                <p class="sobrelinea verde">U-NICELL • HACIA LA TECNOLOGÍA</p>
+                <h1>Conectamos personas, ideas y tecnología.</h1>
+                <p class="nosotros-intro">Somos una tienda digital panameña creada para acercar celulares, accesorios y soluciones móviles confiables a cada persona.</p>
+                <div class="nosotros-acciones"><a class="boton boton-oro" href="productos.html">Explorar productos</a><a class="boton boton-vidrio" href="#mision-vision-valores">Misión y Visión</a><a class="boton boton-vidrio" href="#equipo">Conoce al equipo</a></div>
+            </div>
+            <div class="gif-escena" aria-hidden="true">
+                <div class="gif-telefono"><div class="gif-pantalla"><span>U</span><small>nicell</small><i></i><i></i><i></i></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cinta-promocional" aria-label="Productos disponibles">
+        <div class="cinta-pista"><span>CELULARES</span><b>•</b><span>CARGADORES</span><b>•</b><span>AUDÍFONOS</span><b>•</b><span>COVERS</span><b>•</b><span>POWER BANKS</span><b>•</b><span>SMARTWATCHES</span><b>•</b><span>ACCESORIOS</span><b>•</b><span aria-hidden="true">CELULARES</span><b aria-hidden="true">•</b><span aria-hidden="true">CARGADORES</span><b aria-hidden="true">•</b><span aria-hidden="true">AUDÍFONOS</span><b aria-hidden="true">•</b><span aria-hidden="true">COVERS</span><b aria-hidden="true">•</b><span aria-hidden="true">POWER BANKS</span><b aria-hidden="true">•</b></div>
+    </section>
+
+    <section class="contenedor historia-grid">
+        <div class="historia-tarjeta">
+            <p class="sobrelinea verde">NUESTRA ESENCIA</p>
+            <h2>Más que una venta, una conexión útil.</h2>
+            <p>En U-nicell combinamos equipos móviles, accesorios esenciales y atención cercana para que elegir tecnología sea simple, seguro y emocionante.</p>
+            <p>Nos inspiramos en los valores del Campus de la Universidad de Panamá: conocimiento, crecimiento, compromiso y el impulso de avanzar <strong>hacia la luz</strong>.</p>
+        </div>
+        <div class="principios-grid">
+            <article><h3>Confianza</h3><p>Productos y orientación para comprar con seguridad.</p></article>
+            <article><h3>Innovación</h3><p>Tecnología que acompaña tu ritmo y tus metas.</p></article>
+            <article><h3>Cercanía</h3><p>Atención humana, clara y pensada para Panamá.</p></article>
+            <article><h3>Movimiento</h3><p>Ofertas y novedades siempre en conexión.</p></article>
+        </div>
+    </section>
+
+    <section class="mvv-seccion" id="mision-vision-valores" aria-labelledby="titulo-mvv">
+        <div class="contenedor">
+            <div class="encabezado-mvv">
+                <div>
+                    <p class="sobrelinea verde">IDENTIDAD CORPORATIVA</p>
+                    <h2 id="titulo-mvv">Misión, Visión y Valores</h2>
+                    <p>El propósito que guía nuestro servicio, la meta que proyectamos para Panamá y los principios éticos detrás de cada equipo.</p>
+                </div>
+                <span class="insignia-equipo">SELLO U-NICELL</span>
+            </div>
+
+            <div class="mv-grid">
+                <article class="mv-tarjeta mv-mision">
+                    <div class="mv-tarjeta-top">
+                        <div class="mv-icono" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+                        </div>
+                        <span class="mv-etiqueta">01 • PROPÓSITO</span>
+                    </div>
+                    <h3>Misión</h3>
+                    <p>Acercar a cada persona en Panamá smartphones desbloqueados de fábrica, equipos 5G certificados y accesorios móviles esenciales mediante una experiencia digital ágil, precios transparentes, asesoría cercana y entregas garantizadas en todo el país.</p>
+                </article>
+
+                <article class="mv-tarjeta mv-vision">
+                    <div class="mv-tarjeta-top">
+                        <div class="mv-icono mv-icono-oro" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                        </div>
+                        <span class="mv-etiqueta">02 • PROYECCIÓN</span>
+                    </div>
+                    <h3>Visión</h3>
+                    <p>Consolidarnos como la tienda digital panameña referente en tecnología móvil, distinguida por nuestra identidad universitaria, innovación constante, cobertura nacional y la confianza duradera de quienes avanzan con nosotros hacia la luz.</p>
+                </article>
+            </div>
+
+            <div class="valores-bloque">
+                <div class="valores-encabezado">
+                    <p class="sobrelinea verde">03 • PRINCIPIOS QUE NOS DEFINEN</p>
+                    <h3>Nuestros Valores</h3>
+                </div>
+                <div class="valores-grid">
+                    <article class="valor-tarjeta">
+                        <span class="valor-numero" aria-hidden="true">01</span>
+                        <h4>Integridad</h4>
+                        <p>Actuamos con transparencia en precios, especificaciones y garantía real en cada compra.</p>
+                    </article>
+                    <article class="valor-tarjeta">
+                        <span class="valor-numero" aria-hidden="true">02</span>
+                        <h4>Excelencia</h4>
+                        <p>Seleccionamos celulares y accesorios certificados que aseguran rendimiento y durabilidad.</p>
+                    </article>
+                    <article class="valor-tarjeta">
+                        <span class="valor-numero" aria-hidden="true">03</span>
+                        <h4>Compromiso</h4>
+                        <p>Respaldamos cada pedido con entregas puntuales y seguimiento atento antes y después de tu compra.</p>
+                    </article>
+                    <article class="valor-tarjeta">
+                        <span class="valor-numero" aria-hidden="true">04</span>
+                        <h4>Empatía</h4>
+                        <p>Escuchamos tus necesidades para recomendar el equipo y los accesorios ideales según tu ritmo.</p>
+                    </article>
+                    <article class="valor-tarjeta">
+                        <span class="valor-numero" aria-hidden="true">05</span>
+                        <h4>Identidad</h4>
+                        <p>Reflejamos el espíritu de superación de la Universidad de Panamá: conocimiento, ética y esfuerzo.</p>
+                    </article>
+                    <article class="valor-tarjeta">
+                        <span class="valor-numero" aria-hidden="true">06</span>
+                        <h4>Vanguardia</h4>
+                        <p>Nos mantenemos al día en conectividad 5G, audio inteligente y carga rápida para mantenerte conectado.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="equipo-seccion" id="equipo">
+        <div class="contenedor">
+            <div class="encabezado-equipo"><div><p class="sobrelinea verde">QUIÉNES SOMOS</p><h2>Las personas detrás de U-nicell</h2><p>Conoce al equipo universitario que impulsa U-nicell en Panamá.</p></div><span class="insignia-equipo">CREADO EN PANAMÁ</span></div>
+            <div class="equipo-grid">
+                <article class="miembro-equipo"><div class="foto-equipo"><img src="imagenes/jonathan-marin.jpg" alt="Jonathan Marin"></div><div class="miembro-texto"><p class="rol-equipo">CO-CREADOR</p><h3>Jonathan Marin</h3><p>Impulsando una experiencia tecnológica clara, moderna y cercana.</p></div></article>
+                <article class="miembro-equipo"><div class="foto-equipo"><img src="imagenes/larish-septimo.jpg" alt="Larish Septimo"></div><div class="miembro-texto"><p class="rol-equipo">CO-CREADORA</p><h3>Larish Septimo</h3><p>Conectando el catálogo, la atención y cada detalle de U-nicell.</p></div></article>
+            </div>
+        </div>
+    </section>
+
+    <section class="sucursales-seccion" id="sucursales" aria-labelledby="titulo-sucursales">
+        <div class="contenedor">
+            <div class="encabezado-sucursales">
+                <div>
+                    <p class="sobrelinea verde">UBICACIONES UNIVERSIDAD DE PANAMÁ (UP)</p>
+                    <h2 id="titulo-sucursales">Nuestras sedes en la Universidad de Panamá</h2>
+                    <p>Puntos ficticios de retiro gratuito, asesoría estudiantil y mapa interactivo con Google Maps en campus y centros regionales de la UP.</p>
+                </div>
+                <span class="insignia-equipo">6 SEDES UP CON GOOGLE MAPS</span>
+            </div>
+
+            <div class="sucursales-grid">
+                <article class="sucursal-tarjeta">
+                    <div class="sucursal-top">
+                        <span class="sucursal-badge">CIUDAD DE PANAMÁ • UP</span>
+                        <svg class="sucursal-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                    </div>
+                    <h3>Universidad de Panamá — Campus Central</h3>
+                    <p class="sucursal-campus">Campus Octavio Méndez Pereira</p>
+                    <p class="sucursal-dir">Av. Simón Bolívar (Vía Transístmica), Plaza Estudiantil Hacia la Luz, Local 104, junto a la Facultad de Informática, Electrónica y Comunicación.</p>
+                    <div class="sucursal-mapa">
+                        <iframe title="Google Maps - Universidad de Panamá Campus Central" src="https://maps.google.com/maps?q=Universidad%20de%20Panam%C3%A1%20Campus%20Octavio%20M%C3%A9ndez%20Pereira%2C%20Ciudad%20de%20Panam%C3%A1&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                    <div class="sucursal-pie">
+                        <p class="sucursal-horario">Lun–Sáb • 8:00 a.m. – 7:00 p.m.</p>
+                        <a class="sucursal-btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Universidad%20de%20Panam%C3%A1%20Campus%20Octavio%20M%C3%A9ndez%20Pereira%2C%20Ciudad%20de%20Panam%C3%A1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg> Google Maps</a>
+                    </div>
+                </article>
+
+                <article class="sucursal-tarjeta">
+                    <div class="sucursal-top">
+                        <span class="sucursal-badge">SAN MIGUELITO • CRUSAM UP</span>
+                        <svg class="sucursal-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                    </div>
+                    <h3>Universidad de Panamá — CRU San Miguelito</h3>
+                    <p class="sucursal-campus">Centro Regional Universitario (CRUSAM)</p>
+                    <p class="sucursal-dir">Vía Domingo Díaz, Centro Estudiantil CRUSAM, Módulo B-12, planta baja frente al pabellón académico, San Miguelito.</p>
+                    <div class="sucursal-mapa">
+                        <iframe title="Google Maps - Universidad de Panamá CRU San Miguelito" src="https://maps.google.com/maps?q=Centro%20Regional%20Universitario%20de%20San%20Miguelito%2C%20Panam%C3%A1&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                    <div class="sucursal-pie">
+                        <p class="sucursal-horario">Lun–Sáb • 8:00 a.m. – 6:30 p.m.</p>
+                        <a class="sucursal-btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20Regional%20Universitario%20de%20San%20Miguelito%2C%20Panam%C3%A1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg> Google Maps</a>
+                    </div>
+                </article>
+
+                <article class="sucursal-tarjeta">
+                    <div class="sucursal-top">
+                        <span class="sucursal-badge">PANAMÁ OESTE • CRUPO UP</span>
+                        <svg class="sucursal-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                    </div>
+                    <h3>Universidad de Panamá — CRU Panamá Oeste</h3>
+                    <p class="sucursal-campus">Sede La Chorrera (CRUPO)</p>
+                    <p class="sucursal-dir">Vía Interamericana, Entrada El Coco, Kiosco Tecnológico Universitario, Módulo U-07, frente al Pabellón Académico Principal, La Chorrera.</p>
+                    <div class="sucursal-mapa">
+                        <iframe title="Google Maps - Universidad de Panamá CRU Panamá Oeste" src="https://maps.google.com/maps?q=Centro%20Regional%20Universitario%20de%20Panam%C3%A1%20Oeste%2C%20La%20Chorrera%2C%20Panam%C3%A1&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                    <div class="sucursal-pie">
+                        <p class="sucursal-horario">Lun–Sáb • 8:00 a.m. – 6:30 p.m.</p>
+                        <a class="sucursal-btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20Regional%20Universitario%20de%20Panam%C3%A1%20Oeste%2C%20La%20Chorrera%2C%20Panam%C3%A1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg> Google Maps</a>
+                    </div>
+                </article>
+
+                <article class="sucursal-tarjeta">
+                    <div class="sucursal-top">
+                        <span class="sucursal-badge">COLÓN • CRUC UP</span>
+                        <svg class="sucursal-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                    </div>
+                    <h3>Universidad de Panamá — CRU Colón</h3>
+                    <p class="sucursal-campus">Sede Arco Iris (CRUC)</p>
+                    <p class="sucursal-dir">Arco Iris, Paseo Gorgas, Pabellón Estudiantil U-nicell, Local 05, acceso principal del Campus Universitario, Colón.</p>
+                    <div class="sucursal-mapa">
+                        <iframe title="Google Maps - Universidad de Panamá CRU Colón" src="https://maps.google.com/maps?q=Centro%20Regional%20Universitario%20de%20Col%C3%B3n%2C%20Panam%C3%A1&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                    <div class="sucursal-pie">
+                        <p class="sucursal-horario">Lun–Sáb • 8:30 a.m. – 6:00 p.m.</p>
+                        <a class="sucursal-btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20Regional%20Universitario%20de%20Col%C3%B3n%2C%20Panam%C3%A1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg> Google Maps</a>
+                    </div>
+                </article>
+
+                <article class="sucursal-tarjeta">
+                    <div class="sucursal-top">
+                        <span class="sucursal-badge">COCLÉ • CRU COCLÉ UP</span>
+                        <svg class="sucursal-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                    </div>
+                    <h3>Universidad de Panamá — CRU Coclé</h3>
+                    <p class="sucursal-campus">Sede Penonomé</p>
+                    <p class="sucursal-dir">Vía Interamericana, Llano Marín, Módulo Universitario D-02, frente a la Plaza Estudiantil, Penonomé, Coclé.</p>
+                    <div class="sucursal-mapa">
+                        <iframe title="Google Maps - Universidad de Panamá CRU Coclé" src="https://maps.google.com/maps?q=Centro%20Regional%20Universitario%20de%20Cocl%C3%A9%2C%20Penonom%C3%A9%2C%20Panam%C3%A1&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                    <div class="sucursal-pie">
+                        <p class="sucursal-horario">Lun–Sáb • 8:30 a.m. – 5:30 p.m.</p>
+                        <a class="sucursal-btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20Regional%20Universitario%20de%20Cocl%C3%A9%2C%20Penonom%C3%A9%2C%20Panam%C3%A1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg> Google Maps</a>
+                    </div>
+                </article>
+
+                <article class="sucursal-tarjeta">
+                    <div class="sucursal-top">
+                        <span class="sucursal-badge">VERAGUAS • CRUV UP</span>
+                        <svg class="sucursal-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg>
+                    </div>
+                    <h3>Universidad de Panamá — CRU Veraguas</h3>
+                    <p class="sucursal-campus">Sede Santiago</p>
+                    <p class="sucursal-dir">Vía Panamericana, Galería Universitaria Santiago, Local V-04, edificio de Servicios Estudiantiles, Santiago, Veraguas.</p>
+                    <div class="sucursal-mapa">
+                        <iframe title="Google Maps - Universidad de Panamá CRU Veraguas" src="https://maps.google.com/maps?q=Centro%20Regional%20Universitario%20de%20Veraguas%2C%20Santiago%2C%20Panam%C3%A1&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    </div>
+                    <div class="sucursal-pie">
+                        <p class="sucursal-horario">Lun–Sáb • 8:30 a.m. – 5:30 p.m.</p>
+                        <a class="sucursal-btn-mapa" href="https://www.google.com/maps/search/?api=1&amp;query=Centro%20Regional%20Universitario%20de%20Veraguas%2C%20Santiago%2C%20Panam%C3%A1" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg> Google Maps</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="contenedor">
+        <div class="banner-categorias">
+            <div class="banner-categorias-texto"><p class="sobrelinea verde">TODO EN UN MISMO LUGAR</p><h2>Tu mundo móvil empieza aquí.</h2><p>Celulares, carga rápida, audio, protección, energía portátil y más accesorios para mantenerte conectado.</p><a class="boton boton-oro" href="productos.html">Ver todos los productos</a></div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="contenedor pie"><div><div class="pie-marca">U-NI<span>CELL</span></div><p><strong style="color:#fff;">Smartphones, Celulares 5G y Tecnología Móvil en Panamá</strong></p><p>Plataforma especializada en celulares desbloqueados de fábrica, equipos certificados y entrega garantizada en todo el país.</p><p class="pie-autor">Creado por Jonathan Marin y Larish Septimo</p></div><div><h4>Navegación</h4><ul class="pie-enlaces"><li><a href="index.html">Inicio</a></li><li><a href="productos.html">Catálogo Completo</a></li><li><a href="productos.html?marca=Ofertas">Ofertas Flash</a></li><li><a href="carrito.html">Carrito de Compras</a></li><li><a href="contacto.html">Formulario de Compra</a></li><li><a href="quienes-somos.html">Quiénes somos</a></li></ul></div><div><h4>Contacto y Atención</h4><p><strong style="color:#fff;">U-nicell Panamá</strong></p><p>Sedes UP: Campus Central • CRU San Miguelito • CRU Panamá Oeste • CRU Colón • CRU Coclé • CRU Veraguas • <a href="#sucursales" style="color:#f7d44a;font-weight:700;">Ver direcciones</a></p><p>Tel / WhatsApp: <a href="tel:+50762839352" style="color:#f7d44a;font-weight:700;">+507 6283-9352</a> <a class="pie-wa-link" href="https://wa.me/50762839352?text=Hola%20U-nicell%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer"><svg class="icono-wa-inline" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16.04 3C8.85 3 3 8.81 3 15.96c0 2.29.6 4.53 1.74 6.5L3 29l6.73-1.76a13.06 13.06 0 0 0 6.31 1.61h.01c7.19 0 13.04-5.82 13.04-12.97C29.09 8.81 23.23 3 16.04 3zm7.58 18.37c-.32.9-1.87 1.72-2.59 1.83-.66.1-1.5.14-2.42-.15-.56-.18-1.27-.41-2.18-.8-3.83-1.65-6.33-5.51-6.52-5.76-.19-.26-1.56-2.06-1.56-3.94 0-1.87.98-2.8 1.33-3.18.35-.38.76-.48 1.01-.48.25 0 .51.01.73.02.24.01.55-.09.86.65.32.76 1.09 2.65 1.19 2.84.1.19.16.41.03.66-.13.26-.19.41-.38.64-.19.22-.4.5-.57.67-.19.19-.39.39-.17.77.22.38.99 1.63 2.13 2.64 1.47 1.3 2.7 1.7 3.09 1.89.38.19.6.16.82-.1.22-.25.95-1.1 1.21-1.48.25-.38.51-.32.86-.19.35.13 2.22 1.04 2.6 1.23.38.19.64.29.73.45.1.16.1.94-.22 1.84z"/></svg> Abrir WhatsApp</a></p><p>Correo: larish@unicel.com.pa</p></div></div>
+    <p class="copy">&copy; 2026 U-nicell • Creado por <strong>Jonathan Marin y Larish Septimo</strong>. Todos los derechos reservados.</p>
+</footer>
+<div id="aviso" class="aviso" role="status" aria-live="polite"></div>
+<script src="js/funciones.js"></script>
+</body>
+</html>
